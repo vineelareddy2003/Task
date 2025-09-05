@@ -1,0 +1,56 @@
+body{
+    height:300px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+
+.container{
+    height:30px;
+    width:30px;
+    border-radius:20px;
+    /*border:2px solid;*/
+    animation:a 2s ease; b 1.5s ease 2s forwards;
+    animation-iteration-count: 2;
+
+}
+.container1{
+    background-color: blue;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    
+}
+.container2{
+    background-color: red;
+    animation-duration: 1.5s;
+    animation-delay: 1.5s;
+    
+}
+.container3{
+    background-color: orange;
+    animation-duration: 1.6s;
+    animation-delay: 2s;
+    
+}
+.container4{
+    background-color: green;
+    animation-duration: 1.6s;
+    animation-delay: 2.5s;    
+}
+@keyframes a{
+    from{
+        transform:translateY(40px);
+    }
+    to{
+        transform: translateY(-40px);
+    }
+}
+@keyframes b{
+    from{
+        transform:scaleY(3);
+    }
+    to{
+        transform: scaleY(1);
+    }
+}
